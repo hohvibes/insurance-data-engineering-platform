@@ -156,9 +156,6 @@ Click each section below to explore the solution design.
 
 ---
 
----
-
-
 ## Data Governance and Security
 
 Data governance is considered throughout the data lifecycle rather than treated as a separate activity.
@@ -193,6 +190,42 @@ My approach to data engineering is guided by the following principles:
 Technology should solve business problems, not introduce unnecessary complexity.
 
 ---
+
+## Power BI Dashboard Showcase
+
+The following dashboards demonstrate the reporting capabilities of the insurance analytics platform using synthetic data. The figures are illustrative and do not represent verified commercial performance.
+
+<details>
+<summary><b>1. Executive Overview</b></summary>
+
+Strategic business performance, lead volumes, contact centre activities, policy conversion and regional comparisons.
+
+![Executive Overview](powerbi/screenshots/executive_overview.png)
+
+</details>
+
+<details>
+<summary><b>2. Policy and Financial Performance</b></summary>
+
+Insurance portfolio performance, policy retention, regional premiums and multi-currency financial reporting.
+
+![Policy and Financial Performance](powerbi/screenshots/policy_financial_performance.png)
+
+</details>
+
+<details>
+<summary><b>3. Data Quality and Governance</b></summary>
+
+Data quality monitoring, duplicate detection, missing exchange rates, reporting exceptions and regional data reliability.
+
+![Data Quality and Governance](powerbi/screenshots/data_quality_governance.png)
+
+</details>
+
+The complete Power BI solution is retained privately and is available through professional consultancy and implementation engagements.
+
+---
+
 
 ## About the Developer
 
