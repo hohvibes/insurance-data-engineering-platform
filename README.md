@@ -126,6 +126,31 @@ Power BI provides an interactive reporting environment supported by a structured
 
 ---
 
+## Architecture and Technical Design
+
+### 1. Source System Relationships
+
+The source relationship model illustrates how marketing, contact centre, financial and reference datasets can be integrated into a unified analytical platform.
+
+![Source System Relationships](architecture/source-relationships.png)
+
+### 2. Pipeline Control Flow
+
+The pipeline design incorporates environment validation, sequential processing, error handling and final data reconciliation across the Bronze, Silver and Gold layers.
+
+![Pipeline Control Flow](architecture/pipeline-control-flow.png)
+
+### 3. Gold Layer Dimensional Model
+
+The dimensional model uses shared dimensions and business-specific fact tables to support marketing, insurance and contact centre analytics.
+
+![Gold Layer Dimensional Model](architecture/dimensional-model.png)
+
+These diagrams illustrate the architectural approach. The complete technical implementation is retained privately and is available through professional consultancy and implementation engagements.
+
+---
+
+
 ## Data Governance and Security
 
 Data governance is considered throughout the data lifecycle rather than treated as a separate activity.
