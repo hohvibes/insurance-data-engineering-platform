@@ -226,7 +226,6 @@ The complete Power BI solution is retained privately and is available through pr
 
 ---
 
-
 ## About the Developer
 
 I am an experienced Data Engineering, Business Intelligence and Digital Transformation professional with over 18 years of experience across healthcare, public sector and commercial environments.
